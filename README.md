@@ -8,7 +8,7 @@
 
 A common exception base with machine-readable error names, descriptions and numeric IDs.
 
-[Documentation](https://raxos.dev/error/) | [Packagist](https://packagist.org/packages/raxos/error) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/error/) | [Packagist](https://packagist.org/packages/raxos/error) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Exceptions implement the shared `ExceptionInterface` and serialize to JSON.
 - `ExceptionId` derives repeatable IDs from a class or method name.
@@ -57,13 +57,13 @@ The JSON representation contains `code`, `error` and `error_description`. If no 
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=error
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
